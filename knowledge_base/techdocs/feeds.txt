@@ -1,0 +1,4 @@
+# Live RSS/Atom feeds: new items are added to this assistant's knowledge base automatically.
+# GitHub release notes (Atom) for the libraries you use
+https://github.com/streamlit/streamlit/releases.atom
+https://github.com/langchain-ai/langchain/releases.atom

@@ -1,0 +1,37 @@
+# --- LLM orchestration (LangChain) ---
+langchain>=1.5,<2
+# --- LLM providers (multi-model) ---
+langchain-openai>=1.0,<2          # OpenAI + OpenRouter (OpenAI-compatible)
+langchain-anthropic>=1.7,<2       # Anthropic Claude
+langchain-google-genai>=4.0,<5    # Google Gemini
+langchain-ollama>=1.0,<2          # local models via Ollama
+langchain-community>=0.4,<1
+langchain-text-splitters>=1.1,<2
+# --- Vector database + local embeddings (no extra API key needed) ---
+langchain-chroma>=1.1,<2
+fastembed>=0.9,<1
+# --- UI ---
+streamlit>=1.50,<2
+# --- Document loaders ---
+pypdf>=5
+docx2txt>=0.9
+beautifulsoup4>=4.12
+# --- Tools ---
+yfinance>=1.0
+ddgs>=9
+requests>=2.32
+python-dotenv>=1.0
+# --- Accounts, security, persistence ---
+bcrypt>=4.2                       # password hashing
+cryptography>=43                  # encrypted API keys (Fernet)
+# --- Hybrid search, languages, export ---
+rank-bm25>=0.2.2                  # BM25 keyword search
+langdetect>=1.0.9                 # message language detection
+reportlab>=4.2                    # PDF export
+# --- MCP (Model Context Protocol) ---
+mcp>=1.20,<2                      # serve our tools as MCP servers
+langchain-mcp-adapters>=0.3,<1    # use tools from remote MCP servers
+# --- Evaluation ---
+ragas>=0.4,<0.5
+# --- Dev ---
+pytest>=8

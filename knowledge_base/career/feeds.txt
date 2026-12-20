@@ -1,0 +1,2 @@
+# Live RSS/Atom feeds: new items are added to this assistant's knowledge base automatically.
+# Add labour-market or jobs feeds you trust, one URL per line, e.g. a jobs board's RSS feed.

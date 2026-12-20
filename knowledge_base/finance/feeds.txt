@@ -1,0 +1,3 @@
+# Live RSS/Atom feeds: new items are added to this assistant's knowledge base automatically.
+# US SEC press releases
+https://www.sec.gov/news/pressreleases.rss

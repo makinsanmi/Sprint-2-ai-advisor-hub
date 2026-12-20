@@ -1,0 +1,6 @@
+# One URL per line (web pages or PDFs). Lines starting with # are ignored.
+# Full WEF Future of Jobs Report 2025 (large PDF, ~290 pages):
+https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf
+https://www.weforum.org/publications/the-future-of-jobs-report-2025/digest/
+# US Bureau of Labor Statistics occupational outlook (may block automated downloads; save the page as PDF if so)
+https://www.bls.gov/ooh/fastest-growing.htm

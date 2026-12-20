@@ -1,0 +1,19 @@
+{
+  "_note": "Remote/local MCP servers whose tools are added to assistants. transport: streamable_http | sse | stdio. personas: which assistants get the tools. Tool outputs are treated as untrusted data.",
+  "servers": {
+    "deepwiki": {
+      "enabled": true,
+      "transport": "streamable_http",
+      "url": "https://mcp.deepwiki.com/mcp",
+      "personas": ["techdocs"],
+      "description": "DeepWiki (public, no key): read and ask questions about the documentation of any public GitHub repository"
+    },
+    "advisor-local": {
+      "enabled": false,
+      "transport": "streamable_http",
+      "url": "http://127.0.0.1:8765/mcp",
+      "personas": ["finance"],
+      "description": "This app's own tools served over MCP (start: python -m mcp_servers.advisor_mcp --domain finance --transport streamable-http)"
+    }
+  }
+}

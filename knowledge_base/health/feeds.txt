@@ -1,0 +1,4 @@
+# Live RSS/Atom feeds: new items are added to this assistant's knowledge base automatically.
+# MedlinePlus (NIH) "What's New" and FDA press announcements — verify the URLs still work
+https://medlineplus.gov/feeds/whatsnew.xml
+https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml

@@ -1,0 +1,8 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Run app", "type": "shell", "command": "streamlit run app.py", "problemMatcher": [] },
+    { "label": "Ingest knowledge base", "type": "shell", "command": "python scripts/ingest.py --urls", "problemMatcher": [] },
+    { "label": "Run tests", "type": "shell", "command": "python -m pytest -q", "group": "test", "problemMatcher": [] }
+  ]
+}
